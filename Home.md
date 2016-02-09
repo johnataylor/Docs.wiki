@@ -1,4 +1,4 @@
 Welcome to the Docs wiki!
 
-![My Unicorn](https://github.com/unicorn.png)
+![My Logo](https://github.com/johnataylor/Docs/blob/master/Test.png)
 
